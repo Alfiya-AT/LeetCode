@@ -1,15 +1,18 @@
-class Solution(object):
-    def minCostClimbingStairs(self, cost):
-        """
-        :type cost: List[int]
-        :rtype: int
-        """
-        prev2=cost[0]
-        prev1=cost[1]
+class Solution:
+    
+        
+    def minCostClimbingStairs(self, cost: list[int]) -> int:
+        
+        d={}
+        def f(n,cost):
+            if n<=1:
+                return 0
+            
+            if n in d:
+                return d.get(n)
 
-        for i in range(2,len(cost)):
-            curr=cost[i]+min(prev1,prev2)
-            prev2=prev1
-            prev1=curr
 
-        return min(prev2,prev1)
+            d[n]=min(cost[n-1]+f(n-1,cost), cost[n-2]+f(n-2,cost))
+            return d.get(n)
+
+        return f(len(cost),cost)
