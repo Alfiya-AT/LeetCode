@@ -1,20 +1,16 @@
-class Solution(object):
-    def mergeAlternately(self, word1, word2):
-        """
-        :type word1: str
-        :type word2: str
-        :rtype: str
-        """
-        res=""
+class Solution:
+    def mergeAlternately(self, word1: str, word2: str) -> str:
+        merged = ""
         i=0
         j=0
         while i<len(word1) and j<len(word2):
-            res+=word1[i]
-            res+=word2[j]
+            merged+=word1[i]+word2[j]
             i+=1
             j+=1
-        
-        res+=word1[i:]
-        res+=word2[j:]
 
-        return res
+        if i<len(word1):
+            merged+=word1[i:]
+        else:
+            merged+=word2[j:]
+
+        return merged
