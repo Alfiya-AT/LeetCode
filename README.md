@@ -16,6 +16,7 @@
 | [0821-shortest-distance-to-a-character](https://github.com/Alfiya-AT/LeetCode/tree/master/0821-shortest-distance-to-a-character) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Alfiya-AT/LeetCode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0929-unique-email-addresses](https://github.com/Alfiya-AT/LeetCode/tree/master/0929-unique-email-addresses) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Alfiya-AT/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/Alfiya-AT/LeetCode/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1446-consecutive-characters](https://github.com/Alfiya-AT/LeetCode/tree/master/1446-consecutive-characters) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Alfiya-AT/LeetCode/tree/master/1704-determine-if-string-halves-are-alike) |
@@ -223,6 +224,7 @@
 | [0202-happy-number](https://github.com/Alfiya-AT/LeetCode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/Alfiya-AT/LeetCode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Alfiya-AT/LeetCode/tree/master/0263-ugly-number) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Alfiya-AT/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/Alfiya-AT/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Alfiya-AT/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Alfiya-AT/LeetCode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -480,4 +482,12 @@
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/Alfiya-AT/LeetCode/tree/master/1137-n-th-tribonacci-number) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Alfiya-AT/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Alfiya-AT/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
