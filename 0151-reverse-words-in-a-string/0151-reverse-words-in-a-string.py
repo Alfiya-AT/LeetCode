@@ -1,10 +1,4 @@
-class Solution(object):
-    def reverseWords(self, s):
-        """
-        :type s: str
-        :rtype: str
-        """
-        trim=s.strip()
-        arr=trim.split()
-
-        return " ".join(arr[::-1])
+class Solution:
+    def reverseWords(self, s: str) -> str:
+        s=s.strip().split()
+        return " ".join(s[::-1])
