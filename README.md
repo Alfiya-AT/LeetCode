@@ -117,6 +117,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Alfiya-AT/LeetCode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Alfiya-AT/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Alfiya-AT/LeetCode/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/Alfiya-AT/LeetCode/tree/master/0039-combination-sum) |
 | [0056-merge-intervals](https://github.com/Alfiya-AT/LeetCode/tree/master/0056-merge-intervals) |
@@ -194,6 +195,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Alfiya-AT/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Alfiya-AT/LeetCode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Alfiya-AT/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/Alfiya-AT/LeetCode/tree/master/0075-sort-colors) |
@@ -313,6 +315,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Alfiya-AT/LeetCode/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/Alfiya-AT/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Alfiya-AT/LeetCode/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/Alfiya-AT/LeetCode/tree/master/0680-valid-palindrome-ii) |
