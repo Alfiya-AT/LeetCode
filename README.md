@@ -9,6 +9,7 @@
 | [0125-valid-palindrome](https://github.com/Alfiya-AT/LeetCode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Alfiya-AT/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/Alfiya-AT/LeetCode/tree/master/0187-repeated-dna-sequences) |
+| [0392-is-subsequence](https://github.com/Alfiya-AT/LeetCode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Alfiya-AT/LeetCode/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/Alfiya-AT/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0692-top-k-frequent-words](https://github.com/Alfiya-AT/LeetCode/tree/master/0692-top-k-frequent-words) |
@@ -204,6 +205,7 @@
 | [0202-happy-number](https://github.com/Alfiya-AT/LeetCode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Alfiya-AT/LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Alfiya-AT/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0392-is-subsequence](https://github.com/Alfiya-AT/LeetCode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Alfiya-AT/LeetCode/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/Alfiya-AT/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0821-shortest-distance-to-a-character](https://github.com/Alfiya-AT/LeetCode/tree/master/0821-shortest-distance-to-a-character) |
@@ -282,6 +284,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Alfiya-AT/LeetCode/tree/master/0022-generate-parentheses) |
+| [0392-is-subsequence](https://github.com/Alfiya-AT/LeetCode/tree/master/0392-is-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/Alfiya-AT/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Alfiya-AT/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Counting Sort
