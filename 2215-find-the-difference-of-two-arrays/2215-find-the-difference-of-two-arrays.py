@@ -1,26 +1,18 @@
-class Solution(object):
-    def findDifference(self, nums1, nums2):
-        """
-        :type nums1: List[int]
-        :type nums2: List[int]
-        :rtype: List[List[int]]
-        """
-        
-
-        nums1=list(set(nums1))
-        nums2=list(set(nums2))
-        answer=[0,0]
+class Solution:
+    def findDifference(self, nums1: list[int], nums2: list[int]) -> list[list[int]]:
+        ans=[0,0]
         d1=[]
+        for i in nums1:
+            if i not in nums2 and i not in d1:
+                d1.append(i)
+
         d2=[]
+        for j in nums2:
+            if j not in nums1 and j not in d2:
+                d2.append(j)
 
-        for i in range(len(nums1)):
-            if nums1[i] not in nums2 and nums1[i] not in d1:
-                d1.append(nums1[i])
-        for i in range(len(nums2)):
-            if nums2[i] not in nums1 and nums2[i] not in d2:
-                d2.append(nums2[i])
 
-        answer[0]=d1
-        answer[1]=d2
+        ans[0]=d1
+        ans[1]=d2
 
-        return answer
+        return ans
