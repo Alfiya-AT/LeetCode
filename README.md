@@ -11,6 +11,7 @@
 | [0187-repeated-dna-sequences](https://github.com/Alfiya-AT/LeetCode/tree/master/0187-repeated-dna-sequences) |
 | [0392-is-subsequence](https://github.com/Alfiya-AT/LeetCode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Alfiya-AT/LeetCode/tree/master/0443-string-compression) |
+| [0649-dota2-senate](https://github.com/Alfiya-AT/LeetCode/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Alfiya-AT/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0692-top-k-frequent-words](https://github.com/Alfiya-AT/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0796-rotate-string](https://github.com/Alfiya-AT/LeetCode/tree/master/0796-rotate-string) |
@@ -343,6 +344,7 @@
 | [0011-container-with-most-water](https://github.com/Alfiya-AT/LeetCode/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/Alfiya-AT/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Alfiya-AT/LeetCode/tree/master/0605-can-place-flowers) |
+| [0649-dota2-senate](https://github.com/Alfiya-AT/LeetCode/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Alfiya-AT/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Alfiya-AT/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Alfiya-AT/LeetCode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -549,6 +551,7 @@
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/Alfiya-AT/LeetCode/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/Alfiya-AT/LeetCode/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
