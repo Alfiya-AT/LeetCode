@@ -459,6 +459,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Alfiya-AT/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Depth-First Search
 |  |
@@ -466,6 +467,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Alfiya-AT/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Binary Tree
 |  |
@@ -473,6 +475,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Alfiya-AT/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Bracket Sequences
 |  |
