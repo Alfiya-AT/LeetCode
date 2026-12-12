@@ -5,8 +5,6 @@
 #         self.next = next
 class Solution:
     def deleteMiddle(self, head: ListNode | None) -> ListNode | None:
-        
-
         if not head or not head.next:
             return 
 
