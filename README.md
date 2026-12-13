@@ -461,6 +461,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -469,6 +470,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -477,6 +479,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -510,6 +513,7 @@
 |  |
 | ------- |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
