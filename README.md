@@ -311,6 +311,7 @@
 | [0392-is-subsequence](https://github.com/Alfiya-AT/LeetCode/tree/master/0392-is-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/Alfiya-AT/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Alfiya-AT/LeetCode/tree/master/1137-n-th-tribonacci-number) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Alfiya-AT/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Counting Sort
 |  |
@@ -463,6 +464,7 @@
 | [0437-path-sum-iii](https://github.com/Alfiya-AT/LeetCode/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Depth-First Search
 |  |
@@ -474,6 +476,7 @@
 | [0437-path-sum-iii](https://github.com/Alfiya-AT/LeetCode/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
@@ -485,6 +488,7 @@
 | [0437-path-sum-iii](https://github.com/Alfiya-AT/LeetCode/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Bracket Sequences
 |  |
@@ -525,6 +529,7 @@
 |  |
 | ------- |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
