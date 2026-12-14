@@ -463,6 +463,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/Alfiya-AT/LeetCode/tree/master/0437-path-sum-iii) |
+| [0450-delete-node-in-a-bst](https://github.com/Alfiya-AT/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -492,6 +493,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/Alfiya-AT/LeetCode/tree/master/0437-path-sum-iii) |
+| [0450-delete-node-in-a-bst](https://github.com/Alfiya-AT/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/Alfiya-AT/LeetCode/tree/master/0872-leaf-similar-trees) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Alfiya-AT/LeetCode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -527,6 +529,7 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0450-delete-node-in-a-bst](https://github.com/Alfiya-AT/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Alfiya-AT/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
